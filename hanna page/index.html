@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hanna's Kitchen - African Cuisine</title>
+    <link rel="stylesheet" href="/index.css" />
+    <link
+      href="https://cdn.boxicons.com/fonts/basic/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Slideshow Background -->
+    <div class="slideshow-container">
+      <div
+        class="slide active"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+        "
+      >
+        <div class="slide-caption">Jollof Rice - A West African Classic</div>
+      </div>
+      <div
+        class="slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+        "
+      >
+        <div class="slide-caption">Egusi Soup - Traditional Nigerian Dish</div>
+      </div>
+      <div
+        class="slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+        "
+      >
+        <div class="slide-caption">
+          Cakes - Mouthwateringly Soft and Delicious
+        </div>
+      </div>
+      <div
+        class="slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1563379091339-03246963d96f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+        "
+      >
+        <div class="slide-caption">Tagine - North African Slow-Cooked Stew</div>
+      </div>
+      <div
+        class="slide"
+        style="
+          background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+        "
+      >
+        <div class="slide-caption">
+          Small Chops - Variety of West African Spiced Pastries
+        </div>
+      </div>
+      <div class="overlay"></div>
+    </div>
+
+    <!-- Slideshow Controls -->
+    <div class="slideshow-controls">
+      <div class="slide-dots">
+        <div class="dot active" data-index="0"></div>
+        <div class="dot" data-index="1"></div>
+        <div class="dot" data-index="2"></div>
+        <div class="dot" data-index="3"></div>
+        <div class="dot" data-index="4"></div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <h1>Hanna's Food & Confectionery</h1>
+      </div>
+
+      <div class="header-right">
+        <button class="cart-btn">Cart (0)</button>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+      <h2>Welcome to Hanna's Kitchen</h2>
+      <p>
+        Experience the rich and diverse flavors of authentic African cuisine.
+        Our recipes have been passed down through generations, prepared with
+        love and the freshest ingredients.
+      </p>
+      <button class="cta-button">Explore Our Menu</button>
+    </div>
+
+    <!-- Menu Page -->
+    <div class="menu-page">
+      <div class="menu-header">
+        <h1>Hanna's Menu</h1>
+        <div class="header-right">
+          <button class="cart-btn">Cart (0)</button>
+          <button class="close-menu">✕</button>
+        </div>
+      </div>
+
+      <div class="menu-categories">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="mains">Main Dishes</button>
+        <button class="category-btn" data-category="soups">
+          Soups & Stews
+        </button>
+        <button class="category-btn" data-category="pastries">Pastries</button>
+        <button class="category-btn" data-category="desserts">Desserts</button>
+      </div>
+
+      <div class="menu-items">
+        <!-- Sample menu items would go here -->
+        <div class="menu-item" data-category="mains">
+          <div
+            class="item-image"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');
+            "
+          ></div>
+          <div class="item-details">
+            <h3>Jollof Rice</h3>
+            <p>
+              Traditional West African one-pot rice dish with tomatoes, peppers,
+              and spices.
+            </p>
+            <div class="item-price">
+              <span class="price">$12.99</span>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="soups">
+          <div
+            class="item-image"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');
+            "
+          ></div>
+          <div class="item-details">
+            <h3>Egusi Soup</h3>
+            <p>
+              Nigerian soup made with melon seeds, leafy vegetables, and
+              assorted meat.
+            </p>
+            <div class="item-price">
+              <span class="price">$14.99</span>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="desserts">
+          <div
+            class="item-image"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');
+            "
+          ></div>
+          <div class="item-details">
+            <h3>Chocolate Cake</h3>
+            <p>Rich, moist chocolate cake with creamy frosting.</p>
+            <div class="item-price">
+              <span class="price">$6.99</span>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="mains">
+          <div
+            class="item-image"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1563379091339-03246963d96f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');
+            "
+          ></div>
+          <div class="item-details">
+            <h3>Chicken Tagine</h3>
+            <p>
+              North African slow-cooked stew with chicken, olives, and preserved
+              lemons.
+            </p>
+            <div class="item-price">
+              <span class="price">$16.99</span>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="pastries">
+          <div
+            class="item-image"
+            style="
+              background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');
+            "
+          ></div>
+          <div class="item-details">
+            <h3>Small Chops Platter</h3>
+            <p>
+              Assorted West African pastries including spring rolls, samosas,
+              and puff puff.
+            </p>
+            <div class="item-price">
+              <span class="price">$10.99</span>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menu Backdrop -->
+    <div class="menu-backdrop"></div>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="close-cart">✕</button>
+      </div>
+      <div class="cart-items">
+        <!-- Cart items would be dynamically added here -->
+      </div>
+      <div class="cart-total">
+        <span>Total:</span>
+        <span>$0.00</span>
+      </div>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+    <!-- Cart Notification -->
+    <div class="cart-notification">
+      <div class="notification-icon">✓</div>
+      <div class="notification-content">
+        <div class="notification-title">Item Added to Cart!</div>
+        <div class="notification-message">
+          Your item has been successfully added to your shopping cart.
+        </div>
+      </div>
+    </div>
+    <script src="/index.js"></script>
+  </body>
+</html>
